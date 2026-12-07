@@ -73,7 +73,7 @@ for its creation, so this is no trivial pricing feature.)
 
 Ultimately, we could say we met the performance target and equaled the market's
 own prediction, even slightly edging it out at long time horizons. Acheiving that
-using publicly available data is a result.
+using publicly-available data is a result.
 
 Notebook 03 (sections 13–17) has the full tables, the per-horizon pass/fail results and the
 discussion.
