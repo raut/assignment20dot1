@@ -89,3 +89,11 @@ discussion.
   large late moves, which adds noise to the option features.
 * **Not a trading strategy.** Predicting ITM ignores the option's price, spreads
   and costs but could be used as part of a covered call strategy, for example.
+
+## Links to each notebook
+
+[`01_data_ingestion.ipynb`](01_data_ingestion.ipynb)
+
+[`02_feature_engineering.ipynb`](02_feature_engineering.ipynb)
+
+[`03_modeling_and_evaluation.ipynb`](03_modeling_and_evaluation.ipynb)
