@@ -80,7 +80,7 @@ discussion.
 
 ## Limitations
 
-* **Paid data.** The main option chains come from Alpha Vantage (a paid key).
+* **Paid data.** The main option chains come from Alpha Vantage (a paid service).
   They are included here for evaluation only; once removed, rebuilding them
   requires an API key and about 3 hours to download historical options data.
 * **One test year.** The verdict rests on 12 expiries in one market regime, so
