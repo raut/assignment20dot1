@@ -21,13 +21,16 @@ Run them in order; each one reads the files the one before it saved.
 
 ## Running them in Google Colab
 
-1. Put the project's `data/` folder in your Google Drive as `MyDrive/data`
+1. Clone the repository and copy its `data/` folder to your Google Drive as `MyDrive/data`
    (see [`data/README.md`](data/README.md) for its layout and how to rebuild it).
 2. Open a notebook in Colab and choose **Runtime → Restart session**, then **Runtime → Run all**.
 3. Allow the Google Drive pop-up in the setup cell; the notebook reads and writes `MyDrive/data`.
 
-With the cached data in place, no API key and no download are needed. Run locally, the notebooks
-use `data/` at the repository root instead.
+The repository includes the cached source data notebook 01 needs, so no API key and no download
+are needed, and Run all reproduces the reported results. The Alpha Vantage option files are
+included for evaluation of this personal research project and will be removed afterwards; after
+that, rebuilding them needs your own key (see `data/README.md`). Run locally, the notebooks use
+`data/` at the repository root instead of Google Drive.
 
 ## Headline result
 
@@ -47,8 +50,8 @@ discussion.
 
 ## Limitations
 
-* **Paid data.** The main option chains come from Alpha Vantage (a paid key) and are not in the
-  repository; rebuilding them needs your own key.
+* **Paid data.** The main option chains come from Alpha Vantage (a paid key). They are included
+  here for evaluation only; once removed, rebuilding them needs your own key and about 3 hours.
 * **One test year.** The verdict rests on 12 expiries in one market regime, so intervals are wide.
 * **Stale quotes.** End-of-day option quotes can lag the close on days with large late moves,
   which adds noise to the option features.

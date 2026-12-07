@@ -1,9 +1,21 @@
 # data/
 
-This folder holds every file the notebooks read or write. It is not stored in
-the repository (see `.gitignore`): it is about 1.6 GB, some files exceed
-GitHub's 100 MB limit, the Alpha Vantage option chains are licensed data, and
-the OptionsDX files are a manual download.
+This folder holds every file the notebooks read or write.
+
+**What the repository includes.** The cached source data notebook 01 reads:
+the Alpha Vantage option chains in `raw/alphavantage/` (about 355 MB, 660
+monthly files) and the small Yahoo, Cboe, FRED and earnings files in `raw/`.
+With these in place, Run all needs no API key and no download, and gives the
+same results as the reported run. The Alpha Vantage files are included for
+evaluation of this personal research project and will be removed afterwards.
+
+**What it leaves out.** The OptionsDX files (a manual download, used only for
+the cross-check in section 11 of notebook 01, which is skipped when they are
+absent) and everything the notebooks rebuild: `interim/` (notebook 01, a few
+minutes), `processed/` (notebook 02) and `exports/` (notebook 03).
+
+**Quick start.** Copy this `data/` folder to Google Drive as `MyDrive/data`
+(or keep it here for a local run), then run notebooks 01, 02 and 03 in order.
 
 ## Where the notebooks look for it
 
@@ -27,10 +39,11 @@ Either default can be overridden with the `DATA_DIR` environment variable.
 
 Folder names are lower case, including ticker subfolders (e.g. `raw/alphavantage/spy/`).
 
-## Rebuilding the cache
+## Rebuilding the cache (fallback)
 
-Notebook 01 downloads only files that are missing (or everything when
-`REFRESH_DATA = True`). To rebuild from scratch you need:
+If the Alpha Vantage files are no longer in the repository, notebook 01
+downloads whatever is missing (or everything when `REFRESH_DATA = True`).
+A full download takes about 3 hours. To rebuild from scratch you need:
 
 * an Alpha Vantage API key with access to `HISTORICAL_OPTIONS`, supplied as
   the Colab secret or environment variable `ALPHAVANTAGE_API_KEY` (or typed
